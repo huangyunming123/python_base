@@ -1,0 +1,3 @@
+conda info -e  查看环境列表
+
+conda create -n xxx python=3.9  创建python 环境

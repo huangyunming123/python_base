@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+      <title lang="1">淘宝</title>
+      <title lang="2">淘宝2</title>
+      <title lang="3">淘宝3</title>
+</head>
+<body>
+<h1>大家好</h1>
+<h1>大家好2</h1>
+<div>
+    <h1>大家好3</h1>
+</div>
+<h2>大家好</h2>
+
+<h3>大家好</h3>
+
+<div class="div-1">
+    <p>今天天气不错</p>
+</div>
+<div class="div-2">
+    <p>我想买只哈士奇</p>
+</div>
+</body>
+</html>
+<!--  //div[1] 获取大家好3
+      //div[@class='div-2'] 获取我想买只哈士奇
+      //div/@class 获取div-1  div-2
+      //p/text() 获取今天天气不错 我想买只哈士奇
+
+      //可以跨节点查
+      /默认从html标签 开始  相对路劲
+      //body//h1 body下所有的h1 包括子集跟孙子集
+
+      //title[@lang='1']
+      //title[1]
+      //title[last()] //title[last()-1]
+
+    //title[position()]
+    //title[position()>1 and position()<10]
+
+    //title[text()='淘宝3']
+
+      //title[1]/@lang/text()
+-->

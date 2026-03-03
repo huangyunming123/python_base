@@ -1,0 +1,8 @@
+ 创建项目
+ scrapy startproject my_spider
+
+  cd my_spider
+  scrapy genspider example（爬虫名称baidu） example.com（爬取的目标地址baidu.com）
+
+scrapy crawl baidu  运行脚本
+
